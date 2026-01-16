@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+backend/node_modules/
+
+mobile/node_modules/
+
+**/.env
